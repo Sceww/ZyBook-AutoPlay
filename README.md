@@ -1,3 +1,4 @@
 # ZyBook-AutoPlay
 save time and your sanity
-[install](https://github.com/Sceww/ZyBook-AutoPlay/raw/master/ZyBookAutoPlay.user.js)
+
+[install here](https://github.com/Sceww/ZyBook-AutoPlay/raw/refs/heads/main/ZyBookAutoPlay.user.js)
